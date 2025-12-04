@@ -1,4 +1,4 @@
-# Next.js Server-Side Rendering (SSR) — Developer Guidelines
+# Next.js Server-Side Rendering (SSR): Developer Guidelines
 
 ## 1. What Is SSR in Next.js?
 Server-Side Rendering (SSR) means the page is rendered on the server on every request.  
@@ -47,4 +47,5 @@ export default async function HomePage() {
     </main>
   );
 }
+
 
